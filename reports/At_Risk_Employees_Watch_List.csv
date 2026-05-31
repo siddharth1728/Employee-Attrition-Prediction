@@ -1,0 +1,40 @@
+EmployeeID,Age,Department,JobRole,MonthlyIncome,YearsAtCompany,JobSatisfaction,OverTime,AttritionRisk
+1014,25,HR,Recruiter,2400,0,1,Yes,1.0
+1036,28,Marketing,Marketing Analyst,2600,1,1,Yes,1.0
+1038,22,Finance,Finance Intern,2400,0,2,Yes,1.0
+1023,22,HR,HR Assistant,2500,0,2,Yes,1.0
+1027,23,IT,IT Support,2300,0,1,Yes,1.0
+1030,25,Marketing,Marketing Specialist,2800,1,2,Yes,1.0
+1016,21,IT,IT Support,2200,0,1,Yes,1.0
+1100,24,Finance,Finance Analyst,2900,1,2,Yes,1.0
+1086,22,Finance,Finance Intern,2450,0,2,Yes,1.0
+1098,27,Marketing,Marketing Specialist,2800,1,1,Yes,1.0
+1092,25,IT,IT Support,2500,0,2,Yes,1.0
+1075,23,IT,IT Support,2400,0,1,Yes,1.0
+1082,24,Finance,Finance Analyst,2600,0,1,Yes,1.0
+1034,24,Finance,Finance Analyst,2900,0,2,Yes,1.0
+1032,27,Sales,Sales Representative,2950,1,2,Yes,1.0
+1043,23,IT,IT Support,2350,0,1,Yes,1.0
+1047,24,IT,IT Support,2400,0,1,Yes,1.0
+1070,27,Sales,Sales Representative,3050,1,2,Yes,1.0
+1072,25,HR,HR Assistant,2550,0,2,Yes,1.0
+1067,22,IT,IT Support,2250,0,1,Yes,1.0
+1063,24,Finance,Finance Analyst,2700,0,2,Yes,1.0
+1057,23,HR,Recruiter,2450,0,1,Yes,1.0
+1051,22,IT,IT Support,2300,0,2,Yes,1.0
+1095,23,Finance,Finance Analyst,2750,0,2,Yes,0.99
+1010,24,Marketing,Marketing Specialist,2600,1,2,Yes,0.99
+1053,25,Finance,Finance Analyst,2850,1,2,Yes,0.99
+1020,26,Marketing,Marketing Analyst,2700,1,2,Yes,0.99
+1001,22,Sales,Sales Representative,2500,0,2,Yes,0.98
+1041,26,Sales,Sales Representative,3100,1,2,Yes,0.98
+1080,28,Sales,Sales Representative,3100,1,2,Yes,0.98
+1004,26,IT,IT Support,2800,1,2,Yes,0.98
+1012,27,Sales,Sales Representative,2900,1,2,Yes,0.96
+1025,29,Sales,Sales Representative,3000,2,2,Yes,0.91
+1018,28,Finance,Finance Analyst,3200,2,2,Yes,0.86
+1006,23,IT,Software Engineer,3000,0,3,Yes,0.85
+1021,35,Sales,Sales Representative,3500,4,3,No,0.81
+1089,26,Sales,Sales Representative,3200,2,2,Yes,0.78
+1049,31,Sales,Sales Representative,3400,4,3,No,0.74
+1008,29,IT,Software Engineer,3500,2,2,Yes,0.72

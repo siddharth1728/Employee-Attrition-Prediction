@@ -1,0 +1,101 @@
+EmployeeID,Age,Department,DistanceFromHome,EducationField,JobRole,JobSatisfaction,MonthlyIncome,NumCompaniesWorked,YearsAtCompany,OverTime,Attrition,YearsSinceLastPromotion,MaritalStatus,PerformanceRating
+1001,22,Sales,10,Medical,Sales Representative,2,2500,0,0,Yes,Yes,0,Single,3
+1002,34,IT,15,Technical Degree,Software Engineer,4,4500,2,5,No,No,2,Married,4
+1003,41,HR,8,Medical,HR Manager,3,3800,1,8,No,No,3,Married,4
+1004,26,IT,25,Technical Degree,IT Support,2,2800,1,1,Yes,Yes,0,Single,2
+1005,45,Sales,12,Life Sciences,Sales Manager,4,5200,3,10,No,No,4,Married,4
+1006,23,IT,5,Technical Degree,Software Engineer,3,3000,0,0,Yes,Yes,0,Single,3
+1007,38,Finance,20,Medical,Finance Analyst,3,4200,2,6,No,No,2,Single,3
+1008,29,IT,30,Technical Degree,Software Engineer,2,3500,1,2,Yes,Yes,0,Divorced,2
+1009,51,Sales,8,Medical,Sales Manager,4,5800,4,15,No,No,5,Married,4
+1010,24,Marketing,18,Medical,Marketing Specialist,2,2600,0,1,Yes,Yes,0,Single,2
+1011,39,IT,7,Technical Degree,IT Manager,4,5000,3,9,No,No,3,Married,4
+1012,27,Sales,22,Life Sciences,Sales Representative,2,2900,1,1,Yes,Yes,0,Single,3
+1013,44,Finance,12,Medical,Senior Analyst,4,5500,3,12,No,No,4,Married,4
+1014,25,HR,35,Medical,Recruiter,1,2400,0,0,Yes,Yes,0,Single,2
+1015,36,Marketing,9,Technical Degree,Product Manager,4,4800,2,7,No,No,3,Married,4
+1016,21,IT,40,Life Sciences,IT Support,1,2200,0,0,Yes,Yes,0,Single,1
+1017,43,Sales,11,Medical,Sales Manager,4,5500,4,11,No,No,4,Married,4
+1018,28,Finance,28,Technical Degree,Finance Analyst,2,3200,1,2,Yes,Yes,0,Single,2
+1019,48,IT,6,Technical Degree,IT Director,4,6500,5,14,No,No,5,Married,4
+1020,26,Marketing,19,Medical,Marketing Analyst,2,2700,0,1,Yes,Yes,0,Single,3
+1021,35,Sales,13,Life Sciences,Sales Representative,3,3500,2,4,No,Yes,2,Married,3
+1022,40,IT,14,Technical Degree,Software Engineer,4,4600,3,8,No,No,3,Married,4
+1023,22,HR,32,Medical,HR Assistant,2,2500,0,0,Yes,Yes,0,Single,2
+1024,37,Finance,10,Medical,Finance Manager,4,5300,2,9,No,No,4,Married,4
+1025,29,Sales,26,Life Sciences,Sales Representative,2,3000,1,2,Yes,Yes,0,Single,2
+1026,44,Marketing,7,Technical Degree,Senior Manager,4,5700,4,12,No,No,4,Married,4
+1027,23,IT,38,Medical,IT Support,1,2300,0,0,Yes,Yes,0,Single,2
+1028,41,Sales,9,Life Sciences,Sales Manager,4,5400,3,10,No,No,4,Married,4
+1029,31,Finance,17,Medical,Finance Analyst,3,3800,2,5,No,No,2,Single,3
+1030,25,Marketing,24,Technical Degree,Marketing Specialist,2,2800,0,1,Yes,Yes,0,Single,2
+1031,39,IT,11,Technical Degree,Software Engineer,4,4700,3,7,No,No,3,Married,4
+1032,27,Sales,29,Medical,Sales Representative,2,2950,1,1,Yes,Yes,0,Single,2
+1033,46,HR,8,Medical,HR Manager,4,5200,4,13,No,No,4,Married,4
+1034,24,Finance,20,Life Sciences,Finance Analyst,2,2900,0,0,Yes,Yes,0,Single,2
+1035,42,IT,12,Technical Degree,IT Manager,4,5100,3,9,No,No,3,Married,4
+1036,28,Marketing,31,Medical,Marketing Analyst,1,2600,1,1,Yes,Yes,0,Single,1
+1037,38,Sales,10,Life Sciences,Sales Manager,4,5600,3,11,No,No,4,Married,4
+1038,22,Finance,23,Medical,Finance Intern,2,2400,0,0,Yes,Yes,0,Single,2
+1039,44,IT,13,Technical Degree,Senior Engineer,4,4900,4,10,No,No,3,Married,4
+1040,30,Marketing,6,Technical Degree,Product Manager,4,4900,2,7,No,No,3,Married,4
+1041,26,Sales,27,Medical,Sales Representative,2,3100,1,1,Yes,Yes,0,Single,2
+1042,40,Finance,14,Life Sciences,Finance Manager,4,5400,3,8,No,No,4,Married,4
+1043,23,IT,36,Medical,IT Support,1,2350,0,0,Yes,Yes,0,Single,1
+1044,37,Sales,8,Medical,Sales Manager,4,5500,3,10,No,No,4,Married,4
+1045,29,Marketing,21,Technical Degree,Marketing Manager,3,4200,2,6,No,No,2,Single,3
+1046,45,HR,9,Medical,HR Director,4,5800,4,14,No,No,5,Married,4
+1047,24,IT,33,Life Sciences,IT Support,1,2400,0,0,Yes,Yes,0,Single,2
+1048,41,Finance,15,Medical,Senior Analyst,4,5600,3,9,No,No,4,Married,4
+1049,31,Sales,11,Medical,Sales Representative,3,3400,2,4,No,Yes,2,Married,3
+1050,39,Marketing,7,Technical Degree,Product Manager,4,5000,2,8,No,No,3,Married,4
+1051,22,IT,39,Medical,IT Support,2,2300,0,0,Yes,Yes,0,Single,2
+1052,43,Sales,12,Life Sciences,Sales Manager,4,5700,4,12,No,No,4,Married,4
+1053,25,Finance,19,Technical Degree,Finance Analyst,2,2850,0,1,Yes,Yes,0,Single,2
+1054,38,Marketing,8,Medical,Senior Manager,4,5600,2,10,No,No,4,Married,4
+1055,28,IT,28,Technical Degree,Software Engineer,3,3900,1,3,Yes,No,1,Single,3
+1056,44,Sales,10,Medical,Sales Manager,4,5400,3,11,No,No,4,Married,4
+1057,23,HR,34,Life Sciences,Recruiter,1,2450,0,0,Yes,Yes,0,Single,1
+1058,40,Finance,13,Medical,Finance Manager,4,5300,3,8,No,No,3,Married,4
+1059,32,IT,22,Technical Degree,Software Engineer,3,4000,2,5,No,No,2,Married,3
+1060,26,Marketing,6,Medical,Marketing Specialist,3,3100,1,2,No,No,1,Single,3
+1061,37,Sales,25,Life Sciences,Sales Representative,2,3200,1,3,Yes,No,1,Single,2
+1062,42,IT,14,Technical Degree,IT Manager,4,5200,3,9,No,No,3,Married,4
+1063,24,Finance,30,Medical,Finance Analyst,2,2700,0,0,Yes,Yes,0,Single,2
+1064,39,Marketing,11,Technical Degree,Product Manager,4,5100,2,8,No,No,3,Married,4
+1065,29,Sales,18,Medical,Sales Representative,3,3300,1,2,Yes,No,1,Single,3
+1066,46,HR,7,Medical,HR Manager,4,5500,4,14,No,No,5,Married,4
+1067,22,IT,37,Life Sciences,IT Support,1,2250,0,0,Yes,Yes,0,Single,1
+1068,41,Finance,12,Medical,Senior Analyst,4,5400,3,10,No,No,4,Married,4
+1069,35,Marketing,9,Technical Degree,Marketing Manager,4,4700,2,7,No,No,2,Married,4
+1070,27,Sales,24,Medical,Sales Representative,2,3050,1,1,Yes,Yes,0,Single,2
+1071,43,IT,15,Technical Degree,Software Engineer,4,4800,3,8,No,No,3,Married,4
+1072,25,HR,29,Medical,HR Assistant,2,2550,0,0,Yes,Yes,0,Single,2
+1073,38,Finance,10,Life Sciences,Finance Analyst,3,3900,2,6,No,No,2,Married,3
+1074,44,Marketing,8,Technical Degree,Senior Manager,4,5800,3,11,No,No,4,Married,4
+1075,23,IT,35,Medical,IT Support,1,2400,0,0,Yes,Yes,0,Single,2
+1076,40,Sales,13,Medical,Sales Manager,4,5600,3,10,No,No,4,Married,4
+1077,31,Finance,21,Technical Degree,Finance Manager,4,5200,2,7,No,No,3,Single,4
+1078,26,Marketing,6,Medical,Marketing Analyst,3,3200,1,2,No,No,1,Single,3
+1079,42,IT,19,Technical Degree,IT Director,4,6200,4,13,No,No,5,Married,4
+1080,28,Sales,26,Life Sciences,Sales Representative,2,3100,1,1,Yes,Yes,0,Single,2
+1081,37,HR,9,Medical,HR Manager,4,5300,3,9,No,No,3,Married,4
+1082,24,Finance,32,Medical,Finance Analyst,1,2600,0,0,Yes,Yes,0,Single,1
+1083,39,IT,14,Technical Degree,Software Engineer,4,4900,2,7,No,No,3,Married,4
+1084,29,Marketing,11,Technical Degree,Product Manager,4,5000,2,6,No,No,2,Married,4
+1085,45,Sales,8,Life Sciences,Sales Manager,4,5700,4,12,No,No,4,Married,4
+1086,22,Finance,27,Medical,Finance Intern,2,2450,0,0,Yes,Yes,0,Single,2
+1087,41,IT,15,Technical Degree,IT Manager,4,5400,3,10,No,No,4,Married,4
+1088,34,Marketing,7,Medical,Senior Manager,4,5600,2,9,No,No,3,Married,4
+1089,26,Sales,23,Medical,Sales Representative,2,3200,1,2,Yes,Yes,0,Single,2
+1090,38,HR,10,Medical,Recruiter,3,3800,2,5,No,No,2,Married,3
+1091,43,Finance,18,Technical Degree,Finance Manager,4,5500,3,11,No,No,4,Married,4
+1092,25,IT,31,Life Sciences,IT Support,2,2500,0,0,Yes,Yes,0,Single,2
+1093,40,Marketing,12,Medical,Product Manager,4,5200,2,8,No,No,3,Married,4
+1094,30,Sales,9,Medical,Sales Manager,4,5400,3,10,No,No,4,Married,4
+1095,23,Finance,25,Technical Degree,Finance Analyst,2,2750,0,0,Yes,Yes,0,Single,2
+1096,37,IT,14,Technical Degree,Software Engineer,4,4700,2,7,No,No,2,Married,4
+1097,44,HR,8,Medical,HR Director,4,5700,4,13,No,No,5,Married,4
+1098,27,Marketing,28,Medical,Marketing Specialist,1,2800,1,1,Yes,Yes,0,Single,2
+1099,39,Sales,11,Life Sciences,Sales Manager,4,5500,3,11,No,No,4,Married,4
+1100,24,Finance,20,Medical,Finance Analyst,2,2900,0,1,Yes,Yes,0,Single,2
